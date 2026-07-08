@@ -1,0 +1,14 @@
+{
+	"name": "personal-dns",
+	"version": "1.0.0",
+	"description": "Minimal TCP authoritative DNS server — built from scratch to understand DNS wire format and networking fundamentals",
+	"type": "module",
+	"scripts": {
+		"start": "tsx app/main.ts",
+		"dev": "tsx app/main.ts"
+	},
+	"devDependencies": {
+		"@types/node": "^20.12.11",
+		"tsx": "^4.19.0"
+	}
+}
